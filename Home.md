@@ -5,3 +5,11 @@ Best practices, code snippets, and other wisdom nuggets by and for developers at
 _Please note that as of July 2023, this is a brand-new space that we intend to build out as quickly as possible. It is private to people belonging to the github organization and much here may be incomplete or in draft form._
 ***
 
+## Sections
+
+### [Support](https://github.com/mergeweb/docs/wiki/Support)
+
+#### Top Articles
+
+* [Supporting WordPress sites that we do NOT host, and that are NOT hosted on WPEngine](https://github.com/mergeweb/docs/wiki/Support#supporting-wordpress-sites-that-we-do-not-host-and-that-are-not-hosted-on-wpengine)
+
