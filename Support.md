@@ -1,6 +1,6 @@
 This section contains information and best practices for handling the support of existing projects once they've been launched.
 
-## What counts as support?
+# What counts as support?
 
 Support requests boil down to two scenarios:
 
@@ -9,11 +9,16 @@ Support requests boil down to two scenarios:
 
 Pretty much everything else counts as new work and often requires some form of scope and sales agreement.
 
-## Supporting WordPress sites hosted by Up&Up
+# General WordPress Support Guidelines (grouped by hosting scenario)
+## WordPress sites hosted by Up&Up
 
 TODO: Add general guidelines for typical (hosted by us) WP support
 
-## Supporting WordPress sites that we do NOT host, and that are NOT hosted on WPEngine
+## Client-hosted WordPress sites that ARE on WPEngine
+
+TODO: Add general guidelines for this scenario
+
+## Client-hosted WordPress sites that are NOT on WPEngine
 
 Some clients with support contracts elect to host their site themselves or with a third-party other than WPEngine. In these cases, we use [BlogVault](https://blogvault.net/) to provide the following essential services:
   
