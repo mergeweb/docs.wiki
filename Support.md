@@ -10,15 +10,16 @@ Support requests boil down to two scenarios:
 Pretty much everything else counts as new work and often requires some form of scope and sales agreement.
 
 # General WordPress Support Guidelines (grouped by hosting scenario)
-## WordPress sites hosted by Up&Up
+
+## Sites hosted by Up&Up
 
 TODO: Add general guidelines for typical (hosted by us) WP support
 
-## Client-hosted WordPress sites that ARE on WPEngine
+## Client-hosted sites that ARE on WPEngine
 
 TODO: Add general guidelines for this scenario
 
-## Client-hosted WordPress sites that are NOT on WPEngine
+## Client-hosted sites that are NOT on WPEngine
 
 Some clients with support contracts elect to host their site themselves or with a third-party other than WPEngine. In these cases, we use [BlogVault](https://blogvault.net/) to provide the following essential services:
   
