@@ -69,14 +69,14 @@ You will need the following to complete a transfer request:
 4. Support Pin for the receiving account 
 
 #### Recommended instructions for the client:
+```
+To move your site to your own account on WPEngine, please do the following:
+1. Sign up for the desired plan on WPEngine_
+   * When selecting a plan, keep in mind that your site currently has an average of around {Insert value from WPE Dashboard}, with a current 30-day total of {Insert value from WPE Dashboard}, and storage use of about {Insert value from WPE Dashboard}GB.
+2. Send Up&Up the following information:
+   * Name of the account we’re moving the environment to
+   * Support Pin for the receiving account - If you need help finding your PIN, please see [this article](https://wpengine.com/support/verifying-your-user-portal-account-when-contacting-support/)
 
-_To move your site to your own account on WPEngine, please do the following:_
-_1. Sign up for the desired plan on WPEngine_
-   _* When selecting a plan, keep in mind that your site currently has an average of around {Insert value from WPE Dashboard}, with a current 30-day total of {Insert value from WPE Dashboard}, and storage use of about {Insert value from WPE Dashboard}GB._
-_2. Send Up&Up the following information:_
-   _* Name of the account we’re moving the environment to_
-   _* Support Pin for the receiving account - If you need help finding your PIN, please see [this article](https://wpengine.com/support/verifying-your-user-portal-account-when-contacting-support/)_
-
-_We’ll take it from there, let you know when the transfer is complete, and make sure you’re informed of any necessary follow-up actions afterward._
-
+We’ll take it from there, let you know when the transfer is complete, and make sure you’re informed of any necessary follow-up actions afterward.
+```
  
