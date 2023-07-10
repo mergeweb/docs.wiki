@@ -12,4 +12,5 @@ _Please note that as of July 2023, this is a brand-new space that we intend to b
 #### Top Articles
 
 * [Supporting WordPress sites that we do NOT host, and that are NOT hosted on WPEngine](https://github.com/mergeweb/docs/wiki/Support#client-hosted-sites-that-are-not-on-wpengine)
+* [Transferring Sites to New Hosting](https://github.com/mergeweb/docs/wiki/Support#transfering-sites-to-new-hosting)
 
