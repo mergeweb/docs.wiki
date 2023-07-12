@@ -8,9 +8,14 @@ _Please note that as of July 2023, this is a brand-new space that we intend to b
 ## Sections
 
 ### [Support](https://github.com/mergeweb/docs/wiki/Support)
+Articles, process documentation, and other resources for supporting our clients.
 
 #### Top Articles
 
 * [Supporting WordPress sites that we do NOT host, and that are NOT hosted on WPEngine](https://github.com/mergeweb/docs/wiki/Support#client-hosted-sites-that-are-not-on-wpengine)
 * [Transferring Sites to New Hosting](https://github.com/mergeweb/docs/wiki/Support#transfering-sites-to-new-hosting)
+
+### [Glossary](docs/Glossary.md)
+A glossary of terms and acronyms used at Up&Up.
+
 
