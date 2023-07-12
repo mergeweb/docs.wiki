@@ -15,7 +15,7 @@ Articles, process documentation, and other resources for supporting our clients.
 * [Supporting WordPress sites that we do NOT host, and that are NOT hosted on WPEngine](https://github.com/mergeweb/docs/wiki/Support#client-hosted-sites-that-are-not-on-wpengine)
 * [Transferring Sites to New Hosting](https://github.com/mergeweb/docs/wiki/Support#transfering-sites-to-new-hosting)
 
-### [Glossary](docs/wiki/Glossary)
+### [Glossary](Glossary)
 A glossary of terms and acronyms used at Up&Up.
 
 
