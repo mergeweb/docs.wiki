@@ -37,7 +37,27 @@ WPEngine is a managed WordPress host. Their administrative tools and support tea
 | 📝 TODO | This section needs to be updated |
 | ------- | -------------------------------- |
 
+## Linode
 
+## Amazon Web Services (AWS)
+
+## Google Cloud
+
+## Digital Ocean
+
+## Other
+
+### CloudFlare
+
+### Hover
+
+### Google Domains
+
+### GoDaddy
+
+### FileStack
+
+### ZipCode API
 
 Available Legacy Documentation (outdated):
 * [WordPress Update Process](https://docs.google.com/document/d/1EV_yO0uhyWzBElJ-nbLWiU_VboIzItd1T8GxG1q2zeE/edit?usp=sharing)
