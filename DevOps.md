@@ -59,6 +59,8 @@ None. This site was used to host Clemson Alumni Clubs before we had our own dedi
 #### Maintenance Requirements 
 None. Deletion and cancellation of service are recommended.
 
+----
+
 ## Linode
 
 ## Amazon Web Services (AWS)
