@@ -1,14 +1,12 @@
 # Overview
 This section covers topics related to the infrastructure (servers, services, etc.) that our projects run on and how we interact with them (deployments, maintenance, troubleshooting, etc.).
 
-# Infrastructure
+# Servers (grouped by provider)
 
-## Servers (grouped by provider)
-
-### [WPEngine (WPE)](https://wpengine.com/)
+## [WPEngine (WPE)](https://wpengine.com/)
 WPEngine is a managed WordPress host. Their administrative tools and support team are excellent.
 
-#### Server 1: upandupagency
+### Server 1: upandupagency
 * Server Type: [Dedicated}(https://wpengine.com/resources/dedicated-wordpress-hosting/)
 * Extras:
   * Storage (+100GB)
@@ -22,11 +20,11 @@ WPEngine is a managed WordPress host. Their administrative tools and support tea
     * Issued for each individual who needs access
     * Stored in 1Pass
 
-##### Projects Hosted Here
+#### Projects Hosted Here
 * All Up&Up hosted WordPress projects (including our own site)
 * All WordPress-based marketing landing pages
 
-##### Maintenance Requirements
+#### Maintenance Requirements
 * For .Edu clients:
   * Plugin updates (recommended monthly)
   * WordPress updates (regular releases recommended monthly, security patches within 2-3 days of release)
@@ -34,10 +32,10 @@ WPEngine is a managed WordPress host. Their administrative tools and support tea
 * For landing page sites:
   * We do not currently provide updates to landing page sites after launch
 
-##### Maintenance Process
+#### Maintenance Process
 TODO
 
-#### Server 2: upupmultisite
+### Server 2: upupmultisite
 * Server Type: Shared
 * Extras:
   * WP Multisite capable
@@ -49,9 +47,10 @@ TODO
     * Issued for each individual who needs access
     * Stored in 1Pass
 
-##### Projects Hosted Here
+#### Projects Hosted Here
 None. This site was used to host Clemson Alumni Clubs before we had our own dedicated server.
 
-##### Maintenance Requirements 
+#### Maintenance Requirements 
 None. Deletion and cancellation of service are recommended.
 
+----
