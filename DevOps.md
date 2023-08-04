@@ -54,3 +54,10 @@ None. This site was used to host Clemson Alumni Clubs before we had our own dedi
 None. Deletion and cancellation of service are recommended.
 
 ----
+# Legacy Documentation
+These documents were authored by past employees of Up&Up (pre-2022). Parts of them are likely to be outdated, but overall they are often extremely useful.
+
+| Document | Description | Author(s) | Last Updated | Sharing |
+| -------- | ----------- | ------ | ------------ | ------ |
+| [Up&Up Infrastructure Overview]() | List of all servers with relevant notes and diagrams. Best available overview pre-2022. | Nathan Williams(?), Chris Rogers | 03/26/2021 | Restricted |
+
