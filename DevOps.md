@@ -34,9 +34,9 @@ WPEngine is a managed WordPress host. Their administrative tools and support tea
 
 #### Maintenance Process
 
-| 📋  TODO |
-| ------- |
-| This section needs to be updated (TODO: Update WordPress Maintenance Process) |
+| 📝 TODO | This section needs to be updated |
+| ------- | -------------------------------- |
+
 
 
 Available Legacy Documentation (outdated):
