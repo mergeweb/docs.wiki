@@ -61,5 +61,6 @@ These documents were authored by past employees of Up&Up (pre-2022). Parts of th
 | -------- | ----------- | ------ | ------------ | ------ |
 | [Up&Up Infrastructure Overview]() | List of all servers with relevant notes and diagrams. Best available overview pre-2022. | Deleted User (Nathan Williams?), Chris Rogers | 03/26/2021 | Restricted |
 | [Up&Up Monthly Server Maintenance Checklist](https://docs.google.com/document/d/1VjE2oqoO-QsPOcAxg2CnCfHLc5zBY0VoH576RJe7B04/edit?usp=sharing) | Process for monthly maintenance of Linode servers | Deleted User (Nathan Williams?) | 04/20/2021 | Restricted |
+| [WordPress & Drupal Update Checklist](https://docs.google.com/document/d/1IYLeyqUQz3AqjLHrfLSzXXOL1GTyM6a1cnorPBzdBWo/edit?usp=sharing) | Outdated checklist, but shows past process | Deleted User (Nathan Williams?) | 04/26/2021 | Restricted | 
 
 
