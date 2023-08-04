@@ -33,7 +33,13 @@ WPEngine is a managed WordPress host. Their administrative tools and support tea
   * We do not currently provide updates to landing page sites after launch
 
 #### Maintenance Process
-TODO
+> [!NOTE]
+> This section needs to be updated (TODO: Update WordPress Maintenance Process)
+
+
+Available Legacy Documentation (outdated):
+* [WordPress Update Process](https://docs.google.com/document/d/1EV_yO0uhyWzBElJ-nbLWiU_VboIzItd1T8GxG1q2zeE/edit?usp=sharing)
+* [WordPress & Drupal Update Checklist](https://docs.google.com/document/d/1IYLeyqUQz3AqjLHrfLSzXXOL1GTyM6a1cnorPBzdBWo/edit?usp=sharing)
 
 ### Server 2: upupmultisite
 * Server Type: Shared
