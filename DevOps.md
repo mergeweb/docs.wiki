@@ -13,6 +13,7 @@ WPEngine is a managed WordPress host. Their administrative tools and support tea
 * Extras:
   * Storage (+100GB)
   * [Smart Plugin Manager](https://wpengine.com/smart-plugin-manager/) (up to 100 sites)
+  * WP Multisite capable
 * Owner Identity - billing@upandup.agency
 * Managed by - WebDev Dept. > Lead Developer
 * Login Information:
@@ -20,7 +21,37 @@ WPEngine is a managed WordPress host. Their administrative tools and support tea
   * Credentials: 
     * Issued for each individual who needs access
     * Stored in 1Pass
+
 ##### Projects Hosted Here
 * All Up&Up hosted WordPress projects (including our own site)
 * All WordPress-based marketing landing pages
+
+##### Maintenance Requirements
+* For .Edu clients:
+  * Plugin updates (recommended monthly)
+  * WordPress updates (regular releases recommended monthly, security patches within 2-3 days of release)
+  * PHP updates (recommended monthly, as needed to maintain compatibility with WPE services and the project's theme/plugins)
+* For landing page sites:
+  * We do not currently provide updates to landing page sites after launch
+
+##### Maintenance Process
+TODO
+
+#### Server 2: upupmultisite
+* Server Type: Shared
+* Extras:
+  * WP Multisite capable
+* Owner Identity - upandup@upandup.agency
+* Managed by - WebDev Dept. > Lead Developer
+* Login Information:
+  * URL: https://my.wpengine.com
+  * Credentials: 
+    * Issued for each individual who needs access
+    * Stored in 1Pass
+
+##### Projects Hosted Here
+None. This site was used to host Clemson Alumni Clubs before we had our own dedicated server.
+
+##### Maintenance Requirements 
+None. Deletion and cancellation of service are recommended.
 
