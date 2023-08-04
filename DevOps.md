@@ -33,8 +33,10 @@ WPEngine is a managed WordPress host. Their administrative tools and support tea
   * We do not currently provide updates to landing page sites after launch
 
 #### Maintenance Process
-> [!NOTE]
-> This section needs to be updated (TODO: Update WordPress Maintenance Process)
+
+| 📋  TODO |
+| ------- |
+| This section needs to be updated (TODO: Update WordPress Maintenance Process) |
 
 
 Available Legacy Documentation (outdated):
