@@ -1,7 +1,7 @@
 # Overview
 This section covers topics related to the infrastructure (servers, services, etc.) that our projects run on and how we interact with them (deployments, maintenance, troubleshooting, etc.).
 
-# Servers (grouped by provider)
+# Servers & Services (grouped by provider)
 
 ## [WPEngine (WPE)](https://wpengine.com/)
 WPEngine is a managed WordPress host. Their administrative tools and support team are excellent.
@@ -61,8 +61,53 @@ None. Deletion and cancellation of service are recommended.
 
 ----
 
-## Linode
+## Akamai Connected Cloud (ACC)(formerly Linode)
+Akamai recently acquired Linode, our primary partner for legacy hosting. We no longer start any new projects on their infrastructure and all WordPress projects have been migrated to (WPEngine)[#wpengine-wpe].
 
+### Server: ansible
+* Server Type:
+* Key Features:
+* Owner Identity:
+* How to Log In:
+
+#### Projects Hosted Here
+* Lorem Ipsum
+
+#### Maintenance Requirements
+
+| 📝 TODO: | Add maintenance requirements for this server |
+| -------- | -------------------------------------------- |
+
+
+#### Maintenance Process
+
+| 📝 TODO: | Add maintenance process for this server |
+| -------- | --------------------------------------- |
+
+### Server: Bowser
+
+### Server: Bowser.new
+
+### Server: Chomp
+
+### Server: Daisy
+
+### Server: Iggy
+
+### Server: koopa
+
+### Server: Lemmy
+
+### Server: Morton
+
+### Server: Newark.Bowser
+
+### Server: Waluigi
+
+### Server: Wario
+
+### Server: Wario.New 
+----
 ## Amazon Web Services (AWS)
 
 ## Google Cloud
