@@ -85,28 +85,248 @@ Akamai recently acquired Linode, our primary partner for legacy hosting. We no l
 | -------- | --------------------------------------- |
 
 ### Server: Bowser
+* Server Type:
+* Key Features:
+* Owner Identity:
+* How to Log In:
+
+#### Projects Hosted Here
+* Lorem Ipsum
+
+#### Maintenance Requirements
+
+| 📝 TODO: | Add maintenance requirements for this server |
+| -------- | -------------------------------------------- |
+
+
+#### Maintenance Process
+
+| 📝 TODO: | Add maintenance process for this server |
+| -------- | --------------------------------------- |
+
 
 ### Server: Bowser.new
+* Server Type:
+* Key Features:
+* Owner Identity:
+* How to Log In:
+
+#### Projects Hosted Here
+* Lorem Ipsum
+
+#### Maintenance Requirements
+
+| 📝 TODO: | Add maintenance requirements for this server |
+| -------- | -------------------------------------------- |
+
+
+#### Maintenance Process
+
+| 📝 TODO: | Add maintenance process for this server |
+| -------- | --------------------------------------- |
 
 ### Server: Chomp
+* Server Type:
+* Key Features:
+* Owner Identity:
+* How to Log In:
+
+#### Projects Hosted Here
+* Lorem Ipsum
+
+#### Maintenance Requirements
+
+| 📝 TODO: | Add maintenance requirements for this server |
+| -------- | -------------------------------------------- |
+
+
+#### Maintenance Process
+
+| 📝 TODO: | Add maintenance process for this server |
+| -------- | --------------------------------------- |
+
 
 ### Server: Daisy
+* Server Type:
+* Key Features:
+* Owner Identity:
+* How to Log In:
+
+#### Projects Hosted Here
+* Lorem Ipsum
+
+#### Maintenance Requirements
+
+| 📝 TODO: | Add maintenance requirements for this server |
+| -------- | -------------------------------------------- |
+
+
+#### Maintenance Process
+
+| 📝 TODO: | Add maintenance process for this server |
+| -------- | --------------------------------------- |
 
 ### Server: Iggy
+* Server Type:
+* Key Features:
+* Owner Identity:
+* How to Log In:
+
+#### Projects Hosted Here
+* Lorem Ipsum
+
+#### Maintenance Requirements
+
+| 📝 TODO: | Add maintenance requirements for this server |
+| -------- | -------------------------------------------- |
+
+
+#### Maintenance Process
+
+| 📝 TODO: | Add maintenance process for this server |
+| -------- | --------------------------------------- |
 
 ### Server: koopa
+* Server Type:
+* Key Features:
+* Owner Identity:
+* How to Log In:
+
+#### Projects Hosted Here
+* Lorem Ipsum
+
+#### Maintenance Requirements
+
+| 📝 TODO: | Add maintenance requirements for this server |
+| -------- | -------------------------------------------- |
+
+
+#### Maintenance Process
+
+| 📝 TODO: | Add maintenance process for this server |
+| -------- | --------------------------------------- |
 
 ### Server: Lemmy
+* Server Type:
+* Key Features:
+* Owner Identity:
+* How to Log In:
+
+#### Projects Hosted Here
+* Lorem Ipsum
+
+#### Maintenance Requirements
+
+| 📝 TODO: | Add maintenance requirements for this server |
+| -------- | -------------------------------------------- |
+
+
+#### Maintenance Process
+
+| 📝 TODO: | Add maintenance process for this server |
+| -------- | --------------------------------------- |
 
 ### Server: Morton
+* Server Type:
+* Key Features:
+* Owner Identity:
+* How to Log In:
+
+#### Projects Hosted Here
+* Lorem Ipsum
+
+#### Maintenance Requirements
+
+| 📝 TODO: | Add maintenance requirements for this server |
+| -------- | -------------------------------------------- |
+
+
+#### Maintenance Process
+
+| 📝 TODO: | Add maintenance process for this server |
+| -------- | --------------------------------------- |
 
 ### Server: Newark.Bowser
+* Server Type:
+* Key Features:
+* Owner Identity:
+* How to Log In:
+
+#### Projects Hosted Here
+* Lorem Ipsum
+
+#### Maintenance Requirements
+
+| 📝 TODO: | Add maintenance requirements for this server |
+| -------- | -------------------------------------------- |
+
+
+#### Maintenance Process
+
+| 📝 TODO: | Add maintenance process for this server |
+| -------- | --------------------------------------- |
 
 ### Server: Waluigi
+* Server Type:
+* Key Features:
+* Owner Identity:
+* How to Log In:
+
+#### Projects Hosted Here
+* Lorem Ipsum
+
+#### Maintenance Requirements
+
+| 📝 TODO: | Add maintenance requirements for this server |
+| -------- | -------------------------------------------- |
+
+
+#### Maintenance Process
+
+| 📝 TODO: | Add maintenance process for this server |
+| -------- | --------------------------------------- |
 
 ### Server: Wario
+* Server Type:
+* Key Features:
+* Owner Identity:
+* How to Log In:
+
+#### Projects Hosted Here
+* Lorem Ipsum
+
+#### Maintenance Requirements
+
+| 📝 TODO: | Add maintenance requirements for this server |
+| -------- | -------------------------------------------- |
+
+
+#### Maintenance Process
+
+| 📝 TODO: | Add maintenance process for this server |
+| -------- | --------------------------------------- |
 
 ### Server: Wario.New 
+* Server Type:
+* Key Features:
+* Owner Identity:
+* How to Log In:
+
+#### Projects Hosted Here
+* Lorem Ipsum
+
+#### Maintenance Requirements
+
+| 📝 TODO: | Add maintenance requirements for this server |
+| -------- | -------------------------------------------- |
+
+
+#### Maintenance Process
+
+| 📝 TODO: | Add maintenance process for this server |
+| -------- | --------------------------------------- |
+
+
 ----
 ## Amazon Web Services (AWS)
 
