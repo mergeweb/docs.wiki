@@ -1,6 +1,9 @@
 # Overview
 This section covers topics related to the infrastructure (servers, services, etc.) that our projects run on and how we interact with them (deployments, maintenance, troubleshooting, etc.).
 
+| ⭐ Tip: | A spreadsheet of all known projects we host as of 08/11/2023 is available in [this spreadsheet](https://docs.google.com/spreadsheets/d/1FqANLKWHxPA_CQW7LCZR1m9MY5MtMFWj62aS5YjpbD0/edit?usp=sharing) (read access limited to Up&Up staff, write access limited to certain users) |
+| --- | --- |
+
 # Servers & Services (grouped by provider)
 
 ## [WPEngine (WPE)](https://wpengine.com/)
