@@ -42,6 +42,19 @@ BlogVault will automatically create the initial backup once a site is successful
 
 For more information on adding sites to BlogVault, see [BlogVault Docs: How do I add more websites on BlogVault?](https://blogvault.freshdesk.com/support/solutions/articles/25000015575-how-do-i-add-more-websites-on-blogvault-)
 
+### How to set up Local Environment with BlogVault
+[Todo: update this]
+Short version,"by hand" process would be:
+ - Spin up a blank WP site in Local
+ - SFTP files in from BlogVault sandbox
+ - Import DB using MySQL workbench or similar tool
+ - Perform search/replace on db using MySQL workbench or similar tool
+
+See Resources:
+[Import/Export a WordPress Site](https://localwp.com/help-docs/getting-started/how-to-import-a-wordpress-site-into-local/)
+[WP Migrate Lite](https://wordpress.org/plugins/wp-migrate-db/)
+
+
 ### How to update a site using BlogVaut
 
   * Check latest backup in BlogVault. If it is older than a few hours, consider manually synching the site before proceeding.
