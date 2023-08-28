@@ -1,8 +1,18 @@
-Summary of Current Process:
+# Summary of Current Process:
+
+| :memo: TODO: This section is incomplete |
+| --------------------------------------- |
+
+| ❗ WARNING: As of 08/28/2023 this section is based on older notes and practices and should be considered an incomplete outline. |
+| ------- |
 
 ## Pre-Flight
+| :memo: TODO: This section is incomplete |
+| --------------------------------------- |
 
 ### Stakeholder Communication Plan
+| :memo: TODO: This section is incomplete |
+| --------------------------------------- |
 
 #### Access to Client's current site (SFTP/WPadmin etc.)
 For us to move the clients existing docs/images from their media gallery into the new site we need (S)FTP access. Ask them to set up an FTP or SFTP and provide us the following:
@@ -18,6 +28,9 @@ This is an example of what SFTP settings look like for use to get into WPE on ou
 ![sftpSettings](https://github.com/mergeweb/docs/assets/108146318/759d219b-117a-424c-9515-785e3cdbc70a)
 
 #### Communication with IT
+
+| :memo: TODO: This section is incomplete |
+| --------------------------------------- |
 The main concerns we need to share with Client IT is to make sure there are any risks tied to the DNS change of the URL. 
 
 * Are there any known subdirectories in the url path that are outside of the current wordpress media gallery?  If so, those paths need to be moved and the files need to be relocated on the clients side as we shouldn't host non-media files on WPE
