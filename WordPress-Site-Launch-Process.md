@@ -26,11 +26,30 @@ The main concerns we need to share with Client IT is to make sure there are any 
 * Are there any other systems or sites that pull information from the current site - an example would be an intranet that pulls the styles form the main site or pulls links dynamically from the main site.
 
 ### Go Live Plan
-* 301 Redirects
-  * Reconcile HTAccess
-  * 301 Redirects XLS file
-  * Import 301 redirects
-* Top-level pages a11y audit (accessibility)
+
+### 301 Redirects
+| :memo: TODO: This section is incomplete |
+| --------------------------------------- |
+
+*Set up:* 
+https://docs.google.com/spreadsheets/d/1CE3UpLHDH6Amvoco8i9ybrxZBLD2S2ZBMRnAKgj8TPY/edit?usp=sharing
+301
+
+<img width="707" alt="301Setup" src="https://github.com/mergeweb/docs/assets/108146318/bb1875a7-49d7-4bbe-a6e6-b5c8abdf0d45">
+
+*Thomas 301 Spreadsheet:*
+https://docs.google.com/spreadsheets/d/1qqzExio0zbNY4akHA5uB-Dw6MRF4hIXEyPAZFkYsjb0/edit#gid=2007125400
+
+#### Reconcile HTAccess
+We need to get a copy of the clients current htaccess file.  In most cases, they may be a few redirects int he file.  In some cases, there are thousands -- and that is a mess to clean up. 
+
+Se the attached from athens below and you will see only a few redirect paths that we had to tak into consideration.  THe issue with an htaccess file is you have no idea how old a redirect is so I try to review each one to make sure they are still active and then manually add to the new file.  
+
+#### 301 Redirects XLS file
+
+#### Import 301 redirects
+
+### Top-level pages a11y audit (accessibility)
 
 ## Go Live
 
