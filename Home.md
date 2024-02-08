@@ -14,6 +14,7 @@ Articles, process documentation, and other resources for supporting our clients.
 
 * [Supporting WordPress sites that we do NOT host, and that are NOT hosted on WPEngine](https://github.com/mergeweb/docs/wiki/Support#client-hosted-sites-that-are-not-on-wpengine)
 * [Transferring Sites to New Hosting](https://github.com/mergeweb/docs/wiki/Support#transfering-sites-to-new-hosting)
+* [Transferring Sites to Different Hosting Provider(https://github.com/mergeweb/docs/wiki/Transfer-a-Site-to-a-Different-Hosting-Provider)
 * [Launching a New Site](https://github.com/mergeweb/docs/wiki/Launching-a-new-site)
 * [Updating a Site Within Wordpress (no DNS change)](https://github.com/mergeweb/docs/wiki/Updating-a-Site-Within-WordPress-Engine)
 
