@@ -10,8 +10,8 @@ If you are launching or updating a site within Wordpress Engine, follow these st
 > * Select current PRD site.
 
 **** Replace STG environment in current site, and replace with new site
-* If old STG and DEV environments exist, delete.
-* Make new instance of STG in current site.
+> * If old STG and DEV environments exist, delete.
+> * Make new instance of STG in current site.
 > * **_IMPORTANT:_** Select "Copy from an existing environment" and select the new site
 
 **** Copy STG env to PRD site
