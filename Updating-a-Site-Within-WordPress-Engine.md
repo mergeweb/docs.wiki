@@ -19,6 +19,7 @@ If you are launching or updating a site within Wordpress Engine, follow these st
 > * Select "Copy environment"
 > * Copy everything, database, and all.
 > * For more help, use this [resource](https://wpengine.com/support/copy-site/)
+> * During the copy process, the production homepage will redirect to the staging site until the copy has been complete.
 
 **** Tie up loose ends
 > * Change Site Title and Tagline of (updated) production site. Be sure to have the old site title and tagline as a reference.
