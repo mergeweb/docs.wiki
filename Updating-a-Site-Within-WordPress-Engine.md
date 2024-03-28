@@ -2,9 +2,10 @@ If you are launching or updating a site within Wordpress Engine, follow these st
 
 * Make a backup of current site and _new_ site
 
-**** Make an Archive site:
-* Make new instance in Wordpress Engine of the current site
-> * [How to make site](https://www.mrkwp.com/guide/wp-engine-for-wordpress-administrators/site-setup/)
+**** Make an Archive site (transferable site):
+* Make new instance in Wordpress Engine of the current site as a transferable site. This will allow full access, but is free and will not be billable.
+* Make a zip file of current site's latest backup. (More info [here](https://wpengine.com/support/restore/#Download_a_Backup))
+> * [How to make a transferable site](https://wpengine.com/support/transfer-wp-engine-environment/)
 > * Select "Copy from an existing environment"
 > * Select current PRD site.
 
