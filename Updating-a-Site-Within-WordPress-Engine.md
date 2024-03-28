@@ -1,6 +1,7 @@
 If you are launching or updating a site within Wordpress Engine, follow these steps:
 
 * Make a backup of current site and _new_ site
+
 **** Make an Archive site:
 * Make new instance in Wordpress Engine of the current site
 > * [How to make site](https://www.mrkwp.com/guide/wp-engine-for-wordpress-administrators/site-setup/)
