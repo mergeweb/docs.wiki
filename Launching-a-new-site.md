@@ -20,3 +20,4 @@ You will also gain access to the admin portal at the same time, and can continue
 Plugins to install in post launch:
 - Google Site Kit
 - Malcare Security Plugin
+- Smart Plugin Manager on WPE (if not already installed)
