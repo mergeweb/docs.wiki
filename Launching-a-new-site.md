@@ -21,3 +21,4 @@ Plugins to install in post launch:
 - Google Site Kit
 - Malcare Security Plugin
 - Smart Plugin Manager on WPE (if not already installed)
+- WP 2FA
