@@ -17,6 +17,7 @@ Articles, process documentation, and other resources for supporting our clients.
 * [Transferring Sites to Different Hosting Provider](https://github.com/mergeweb/docs/wiki/Transfer-a-Site-to-a-Different-Hosting-Provider)
 * [Launching a New Site](https://github.com/mergeweb/docs/wiki/Launching-a-new-site)
 * [Updating a Site Within Wordpress (no DNS change)](https://github.com/mergeweb/docs/wiki/Updating-a-Site-Within-WordPress-Engine)
+* [Migration Tips and Tricks](https://github.com/mergeweb/docs/wiki/Migration-Tips-and-Tricks)
 
 ### [DevOps](DevOps)
 The services, servers, etc. that our projects run on, and how we interact with them.
